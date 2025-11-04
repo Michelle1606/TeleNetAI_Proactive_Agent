@@ -1,16 +1,16 @@
-🧠 TeleNetAI: A Proactive Agentic AI System using RAG (Llama 3)
-📘 Project Overview
+****🧠 TeleNetAI: A Proactive Agentic AI System using RAG (Llama 3)********
+****📘 Project Overview****
 
 TeleNetAI is a Proactive Agentic AI system designed to provide intelligent, context-aware responses for customer support in a telecom environment.
 The system combines Retrieval-Augmented Generation (RAG) with the Llama 3 Large Language Model to generate accurate, reliable, and domain-specific answers.
 
 It acts as an intelligent chatbot agent that can understand user queries, fetch relevant data from a knowledge base, and respond with precision — bridging the gap between automation and human-like reasoning.
 
-🎯 Objective
+****🎯 Objective****
 
 To build an Agentic AI solution capable of proactive and intelligent decision-making for customer support use cases, improving response accuracy and reducing manual intervention.
 
-🧩 Key Features
+****🧩 Key Features****
 
 🗂️ RAG-based knowledge retrieval — Enhances LLM accuracy using local data context.
 
@@ -22,12 +22,12 @@ To build an Agentic AI solution capable of proactive and intelligent decision-ma
 
 ⚙️ Local model execution — Runs via Ollama using the Llama 3 model for privacy and control.
 
-🧠 Why Agentic AI?
+****🧠 Why Agentic AI?****
 
 Traditional AI workflows are static and rule-based, whereas Agentic AI is dynamic, self-reasoning, and can decide actions autonomously.
 This allows TeleNetAI to analyze context, recall relevant documents, and generate domain-accurate answers — ideal for customer service use cases.
 
-🏗️ System Architecture
+****🏗️ System Architecture****
 
 User Input (via Streamlit Chat UI)
 
@@ -39,7 +39,7 @@ Context + Query fed into Llama 3 — Generates response grounded in retrieved fa
 
 Response displayed on UI
 
-⚙️ Tech Stack
+****⚙️ Tech Stack****
 Component	Technology
 Programming Language	Python
 Interface Framework	Streamlit
@@ -49,7 +49,7 @@ LLM Used	Llama 3
 Vector Database	FAISS
 Data Source	TeleNet customer support knowledge base
 Environment	Conda (telenetai)
-📄 Installation & Setup
+****📄 Installation & Setup****
 Prerequisites
 
 Install Anaconda
@@ -70,7 +70,7 @@ pip install streamlit langchain faiss-cpu ollama
 Run the Application
 streamlit run app.py
 
-🧩 Project Components
+****🧩 Project Components****
 
 app.py — Main chatbot interface and logic
 
@@ -80,11 +80,11 @@ data/ — Contains the knowledge base used for RAG
 
 vectorstore/ — Saved FAISS vector database
 
-👩‍💻 Roles & Contribution
+****👩‍💻 Roles & Contribution****
 Member	Contribution
-Michelle D’Mello	UI Design, Streamlit Integration, Prompt Engineering
-Prashant DeMello	Backend Logic, RAG Implementation, Ollama Integration
-🚧 Challenges Faced
+Radhika Dabholkar	UI Design, Streamlit Integration, Prompt Engineering
+MIchelle De Melo	Backend Logic, RAG Implementation, Ollama Integration
+****🚧 Challenges Faced****
 
 GPU memory errors while initializing Llama 3 locally.
 
@@ -94,12 +94,12 @@ Port conflicts (11434) during model serving.
 
 Handling response consistency in multi-turn conversations.
 
-🧮 Example Prompt Flow
+**🧮 Example Prompt Flow**
 User: How can I check my data balance on TeleNet?
 Agent: (Retrieves relevant info from database)
 Agent: You can check your data balance by dialing *123# or using the TeleNet mobile app.
 
-🔗 References
+**🔗 References**
 
 Ollama Documentation
 
@@ -108,5 +108,6 @@ LangChain Framework
 FAISS by Facebook AI
 
 Meta Llama 3 Model Card
+
 
 Streamlit Documentation
