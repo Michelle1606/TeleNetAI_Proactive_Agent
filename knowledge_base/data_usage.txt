@@ -1,0 +1,4 @@
+To check your data usage, open the TeleNet AI app and go to the Usage section. 
+You can view your daily, weekly, and monthly data consumption there. 
+If you are running low on data, you can purchase add-on data packs directly from the app. 
+Unlimited plans are also available for users with high data needs.

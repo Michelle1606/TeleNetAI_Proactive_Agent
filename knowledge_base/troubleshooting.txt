@@ -1,0 +1,4 @@
+If you are facing connectivity issues, restart your modem or router. 
+Make sure all cables are properly connected and that your device is not in airplane mode. 
+In case of frequent disconnections, check for ongoing maintenance in your area using the Network Status page. 
+If problems persist, you can contact our support team or schedule a technician visit through the app.
